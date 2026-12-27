@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" width="100%"></p>
+
 # RAG Evaluation Harness 📏
 
 **Measure a RAG pipeline in two parts, retrieval and generation, so a bad score tells you which part to fix.**
